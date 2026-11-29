@@ -11,6 +11,16 @@
   "pool": ""
  },
  {
+  "id": "tl-radar",
+  "title": "다각형 티어표",
+  "cat": "도구",
+  "type": "radar",
+  "tag": "Tool",
+  "desc": "꼭짓점마다 능력치를 정하고, 점수를 입력해 다각형으로 비교하는 티어표.",
+  "body": "공격력\n방어력\n속도\n체력\n지능",
+  "date": "2026-11-29"
+ },
+ {
   "id": "magic",
   "title": "magic_bot 개발",
   "cat": "프로젝트",
