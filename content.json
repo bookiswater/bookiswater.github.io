@@ -1,0 +1,79 @@
+[
+ {
+  "id": "tl-classic",
+  "title": "티어리스트 (S~D)",
+  "cat": "도구",
+  "type": "tl",
+  "tag": "Tool",
+  "desc": "항목을 끌어다 놓아 S~D로 분류하는 기본 티어표.",
+  "body": "S #FF7F7F\nA #FFBF7F\nB #FFDF7F\nC #BFFF7F\nD #7FBFFF",
+  "date": "2026-11-29",
+  "pool": ""
+ },
+ {
+  "id": "magic",
+  "title": "magic_bot 개발",
+  "cat": "프로젝트",
+  "type": "post",
+  "tag": "Automation",
+  "desc": "모바일 게임의 반복 작업을 처리하는 맞춤형 자동화 프로그램.",
+  "body": "",
+  "date": "2026-11-29",
+  "files": []
+ },
+ {
+  "id": "desk",
+  "title": "데스크 셋업 최적화",
+  "cat": "프로젝트",
+  "type": "post",
+  "tag": "Hardware",
+  "desc": "커스텀 키보드, 팜레스트, 게이밍 모니터 구성 기록.",
+  "body": "",
+  "date": "2026-11-29",
+  "files": []
+ },
+ {
+  "id": "lol",
+  "title": "LoL Park 직관 및 팀 분석",
+  "cat": "게임",
+  "type": "post",
+  "tag": "Esports",
+  "desc": "현장 관람 후기와 팀 간 라이벌리, 메타 분석.",
+  "body": "",
+  "date": "2026-11-29",
+  "files": []
+ },
+ {
+  "id": "chess",
+  "title": "대학 체스 동아리와 Lichess",
+  "cat": "게임",
+  "type": "post",
+  "tag": "Strategy",
+  "desc": "동아리 운영 기획과 Lichess 매치·오프닝 분석.",
+  "body": "",
+  "date": "2026-11-29",
+  "files": []
+ },
+ {
+  "id": "c-lang",
+  "title": "C 언어 학습 및 과제 회고록",
+  "cat": "글",
+  "type": "post",
+  "tag": "Programming",
+  "desc": "포인터와 메모리 관리를 공부하며 겪은 시행착오를 기록합니다.",
+  "body": "",
+  "date": "2026-11-29",
+  "files": []
+ },
+ {
+  "id": "py-data",
+  "title": "Python 데이터 분석의 기초",
+  "cat": "글",
+  "type": "post",
+  "tag": "Study",
+  "desc": "데이터 처리와 알고리즘 트레이닝 스크립트 작성법.",
+  "body": "",
+  "date": "2026-11-29",
+  "files": []
+ }
+]
